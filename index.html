@@ -8,15 +8,23 @@
 </head>
 <body>
   <div class="container">
-    <div class="header-row" style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
-      <h1>Todo App</h1>
+    <div class="header-row">
+      <h1>My Todos</h1>
       <button id="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
     </div>
     <form id="todo-form">
-      <input id="todo-input" type="text" placeholder="Add todo..." autocomplete="off">
+      <input id="todo-input" type="text" placeholder="What needs to be done?" autocomplete="off">
       <button id="add-btn" type="submit">Add</button>
     </form>
+    <div class="stats-row">
+      <span><span class="stats-count" id="remaining-count">0</span> remaining</span>
+      <span><span class="stats-count" id="done-count">0</span> done</span>
+    </div>
+    <div class="progress-bar-wrap">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
     <ul id="todo-list"></ul>
+    <div class="empty-state"><span>✅</span>All caught up! Add a task above.</div>
   </div>
   <script src="app.js"></script>
 </body>

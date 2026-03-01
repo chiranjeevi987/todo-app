@@ -1,4 +1,4 @@
-Simple Todo App
+Simple Todo App edited
 
 Open `index.html` in your browser to use the app.
 
